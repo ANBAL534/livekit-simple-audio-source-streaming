@@ -10,7 +10,7 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 
 setup(
     name="livekit-simple-audio-source-streaming",
-    version="0.1.1",
+    version="0.1.2",
     author="Aníbal Muñoz",
     author_email="anbal.mc@hotmail.com",
     description="A Python library for streaming audio to LiveKit voice channels using FFmpeg",

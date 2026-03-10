@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "livekit-simple-audio-source-streaming"
-version = "0.1.1"
+version = "0.1.2"
 description = "A Python library for streaming audio to LiveKit voice channels using FFmpeg"
 readme = "README.md"
 license = {file = "LICENSE"}
