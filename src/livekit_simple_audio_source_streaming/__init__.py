@@ -7,7 +7,7 @@ Example:
     >>> # Use VoiceClient to play audio in a LiveKit room
 """
 
-from voice import AudioSourceBase, AudioSource, FFmpegAudio, VoiceClient
+from livekit_simple_audio_source_streaming.voice import AudioSourceBase, AudioSource, FFmpegAudio, VoiceClient
 
 __all__ = [
     "AudioSourceBase",
